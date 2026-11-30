@@ -10,10 +10,11 @@ Mirzazadeh, A., Kannan, A., Tungjitviboonkun, S., Sullivan, K. M., Wang, S., & *
 
 
 ## Accepted / in press
-**Wu, R.**, Tosun, D., Hausle, I., Heston, M., & Scheffler, A. W. (2026). Bayesian Threshold-Aligned Joint Disease Progression Modeling for Alzheimer's Disease. *Statistics and Data Science in Imaging* Accepted.[[Paper](https://arxiv.org/abs/2606.18139), [Code](https://github.com/Rows21/B-TAJ)]
 
 
 ## 2026
+**Wu, R.**, Tosun, D., Hausle, I., Heston, M., & Scheffler, A. W. (2026). A Bayesian Threshold-Aligned Joint Disease Progression Model (B-TAJ DPM) for Alzheimer’s Disease. *Statistics and Data Science in Imaging*, 3(1), 2753424. [[Paper](https://www.tandfonline.com/doi/pdf/10.1080/29979676.2026.2753424), [Code](https://github.com/Rows21/B-TAJ)]
+
 **Wu, R.**, & Yu, Y. (2026). Enhancing Medical Image Segmentation via Heat Conduction Equation. In *Medical Imaging with Deep Learning-Short Papers*. [[Paper](https://openreview.net/forum?id=XsjDVJOIgY&noteId=XsjDVJOIgY), [Code](https://github.com/Rows21/UMH)]
 
 **Wu, R.**, Chen, Z., Zhong, L., Li, H., & Shu, H. (2026). Unleashing diffusion and state space models for medical image segmentation. *Journal of Imaging Informatics in Medicine*, 1-19. [[Paper](https://link.springer.com/article/10.1007/s10278-026-01926-y), [Code](https://github.com/Rows21/k-Means_Mask_Mamba)]
